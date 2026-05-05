@@ -26,4 +26,4 @@ This system helps manage and monitor financial assistance distribution in barang
 
 ## 👨‍💻 Contributors
 - Renan Alburo – Developer
-- (Add your teammates + roles)
+
